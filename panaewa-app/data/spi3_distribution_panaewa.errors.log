@@ -26,3 +26,5 @@
 2026-11: HTTPSConnectionPool(host='api.hcdp.ikewai.org', port=443): Read timed out. (read timeout=60)
 2026-11: HTTPSConnectionPool(host='api.hcdp.ikewai.org', port=443): Read timed out. (read timeout=60)
 2026-11: HTTPSConnectionPool(host='api.hcdp.ikewai.org', port=443): Max retries exceeded with url: /raster?datatype=spi&period=month&timescale=timescale003&date=2026-11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hcdp.ikewai.org', port=443) at 0x77477d4c8dc0>, 'Connection to api.hcdp.ikewai.org timed out. (connect timeout=60)'))
+2026-12: HTTPSConnectionPool(host='api.hcdp.ikewai.org', port=443): Read timed out. (read timeout=60)
+2026-11: HTTPSConnectionPool(host='api.hcdp.ikewai.org', port=443): Read timed out. (read timeout=60)
