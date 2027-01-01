@@ -1,8 +1,8 @@
 {
     "YestYr": 2026,
     "YestMonth": 12,
-    "YestDay": 30,
-    "LastMonth": 11,
+    "YestDay": 31,
+    "LastMonth": 12,
     "LastMonthYr": 2026,
     "relative_humidity": 74.0,
     "tmean_daily": 72.0,
@@ -10,7 +10,7 @@
     "tmean_diff": 2.24,
     "rf_daily": 0.03,
     "rf_monthly": 12.0,
-    "rf_pdiff": -18.0,
+    "rf_pdiff": 1.0,
     "drought": "None",
     "air_quality": "Good"
 }
